@@ -17,15 +17,10 @@
 
 ### The Short Story
 
-Most engineers pick one end of the stack and stay there. I never quite managed to pick just one.
 
-I started by writing a **multitasking OS kernel from scratch in C and x86 Assembly** (paging, interrupts, scheduler — the works) because I wanted to know what was *actually* happening under the hood. Since then, I've bounced happily up and down the stack:
+-I build and deploy cloud data pipelines on **Google Cloud Platform** (Cloud Functions, Cloud Storage, Secret Manager, Docker), **SPFx (React/TypeScript)** web parts, **RAG chatbots**, and custom **MCP servers** plugged into **Microsoft 365 Copilot**.
+- **10,000+ entity C# simulation engine running at 60 FPS**, a multi-client bookmark manager (**React 19 + Fastify + Redis/BullMQ + Rust/Tauri + Manifest V3 extension**), and agentic developer tools.
 
-- **By day (Accenture — Technical Analyst, High Tech):** I build and deploy cloud data pipelines on **Google Cloud Platform** (Cloud Functions, Cloud Storage, Secret Manager, Docker), **SPFx (React/TypeScript)** web parts, **RAG chatbots**, and custom **MCP servers** plugged into **Microsoft 365 Copilot** for an enterprise portal serving **~20,000 users**.
-- **By night:** I build things that scratch my own itch — like a **10,000+ entity C# simulation engine running at 60 FPS**, a multi-client bookmark manager (**React 19 + Fastify + Redis/BullMQ + Rust/Tauri + Manifest V3 extension**), and agentic developer tools.
-- **Away from the keyboard:** Drawing, soccer, padel, and making video games.
-
-> MS in Computer Science (**ITBA**, Buenos Aires) + exchange semester at **UCLouvain** (Belgium). Fluent in English & Spanish. US & Italian citizenship.
 
 ---
 
